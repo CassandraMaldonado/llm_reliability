@@ -33,7 +33,7 @@ torch==2.4.1 ; platform_machine == "arm64"  # ARM.
 numpy==2.1.2
 scipy==1.14.1                   # Statistical tests (KS test for drift detection).
 scikit-learn==1.5.2             # Utility metrics, preprocessing.
-transformers==4.45.2            # HuggingFace models.
+transformers==4.45.2     
 
 # LLM provider SDKs.
 openai==1.52.0
@@ -47,4 +47,4 @@ sentry-sdk[fastapi]==2.17.0    # error tracking.
 # utilities.
 python-dateutil==2.9.0
 pytz==2024.2
-tenacity==9.0.0                 # retry logic with exponential backoff.
+tenacity==9.0.0            
