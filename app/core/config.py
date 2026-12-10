@@ -1,5 +1,3 @@
-# Application settings and configuration.
-    
 from functools import lru_cache
 from typing import List, Optional
 from pydantic import field_validator, PostgresDsn, RedisDsn
