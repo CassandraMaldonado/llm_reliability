@@ -1,4 +1,4 @@
-# Async SQLAlchemy 2.0 database session management.
+# Database session management.
 
 from contextlib import asynccontextmanager
 from typing import AsyncGenerator
