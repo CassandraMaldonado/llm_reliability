@@ -82,7 +82,7 @@ class BaseRepository(Generic[ModelType]):
         await self.session.refresh(obj)
         return obj
 
-# mark the record as deleted while keeping it in the database.
+# deletes record but keeps it in the database.
     async def soft_delete(self, obj: ModelType) -> ModelType:
         from datetime import datetime, timezone
         obj.deleted_at = datetime.now(timezone.utc)
