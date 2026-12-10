@@ -1,4 +1,4 @@
-# Authentication.
+
 
 import hashlib
 import os
@@ -6,11 +6,9 @@ import secrets
 import uuid
 from datetime import datetime, timedelta, timezone
 from typing import Optional, Tuple
-
 import jwt
 from passlib.context import CryptContext
 from sqlalchemy.ext.asyncio import AsyncSession
-
 from app.core.config import settings
 from app.models import User, ApiKey, Organization
 from app.repositories import UserRepository, ApiKeyRepository, OrganizationRepository
