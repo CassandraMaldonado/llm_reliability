@@ -1,4 +1,4 @@
-# Stat drift detection for production LLM metrics.
+# Drift detection for production LLM metrics.
 
 import asyncio
 import logging
@@ -11,7 +11,6 @@ import numpy as np
 from scipy import stats as scipy_stats
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func, and_
-
 from app.models import LLMTrace, EvaluationResult, DriftReport, Alert, AlertRule
 from app.core.config import settings
 
