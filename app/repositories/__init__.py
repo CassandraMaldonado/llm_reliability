@@ -200,12 +200,11 @@ class TraceRepository(BaseRepository[LLMTrace]):
         return list(result.scalars().all())
 
 
-# eval.
+# evaluation scores per metric for a run.
 class EvaluationRepository(BaseRepository[EvaluationResult]):
     model = EvaluationResult
 
     async def get_summary_for_run(self, run_id: uuid.UUID) -> Dict[str, Any]:
-        """Aggregate evaluation scores per metric for a run."""
         result = await self.session.execute(
             select(
                 EvaluationResult.metric_name,
