@@ -279,7 +279,6 @@ class RAGRepository(BaseRepository[RAGEvaluation]):
 
 
 # monitoring and metrics.
-
 class MonitoringRepository(BaseRepository[MonitoringMetric]):
     model = MonitoringMetric
 
