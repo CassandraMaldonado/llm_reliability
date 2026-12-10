@@ -47,10 +47,10 @@ AsyncSessionLocal = async_sessionmaker(
     autoflush=False,
 )
 
-# FastAPI dependency that yields a database session.
-    # Session lifecycle:
-    # 1. Open session at request start and yield to route handler.
-    # 2. Commit on success or rollback on exception.
+# This FastAPI dependency manages the database session for each request.
+# It opens a session and passes it to the route handler.
+# If everything goes well, it commits the changes.
+# If something goes wrong, it rolls back the transaction.
 async def get_db() -> AsyncGenerator[AsyncSession, None]:
     async with AsyncSessionLocal() as session:
         try:
