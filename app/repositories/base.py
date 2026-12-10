@@ -3,10 +3,8 @@
 
 import uuid
 from typing import Generic, List, Optional, Tuple, Type, TypeVar
-
 from sqlalchemy import select, func, and_
 from sqlalchemy.ext.asyncio import AsyncSession
-
 from app.core.database import Base
 
 ModelType = TypeVar("ModelType", bound=Base)
