@@ -58,11 +58,9 @@ class ApiKeyRepository(BaseRepository[ApiKey]):
         await self.session.flush()
 
 
-# experiments.
+# returns experiments with their run counts in one query.
 class ExperimentRepository(BaseRepository[Experiment]):
     model = Experiment
-
-# returns experiments with their run counts in one query.
     async def get_with_run_count(
         self, org_id: uuid.UUID, offset: int = 0, limit: int = 20
     ) -> Tuple[List[Dict], int]:
