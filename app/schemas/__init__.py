@@ -1,7 +1,6 @@
 # Pydantic schemas used for request validation and API responses.
 
-# - Keeps API schemas separate from SQLAlchemy models.
-# - Use Create, Update and Response schemas for each resource.
+# keeping API schemas separate from SQLAlchemy models.
 
 from app.schemas.common import (
     PaginatedResponse,
