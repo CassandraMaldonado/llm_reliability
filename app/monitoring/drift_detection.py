@@ -190,7 +190,7 @@ class DriftDetector:
         return float(statistic), float(p_value)
 
 # z-score of the mean vs baseline distribution, it is more sensitive to the mean shift than KS test.
- # Z-score > threshold = current mean is unusually far from baseline mean.
+# Z-score > threshold = current mean is unusually far from baseline mean.
 
     def _zscore_anomaly(self, baseline: MetricWindow, current: MetricWindow) -> float:
         if not baseline.values or not current.values:
@@ -327,7 +327,7 @@ class DriftDetector:
                     metadata={"threshold_value": check_value, "metric_config": metric_config},
                 )
 
-        return None  # means no drift detected.
+        return None
 
     async def detect_all(
         self,
