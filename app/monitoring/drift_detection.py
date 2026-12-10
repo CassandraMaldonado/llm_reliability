@@ -1,9 +1,5 @@
 # Stat drift detection for production LLM metrics.
 
-# 1. Statistical (KS test): Detects distribution shift over time windows.
-# 2. Threshold-based: Simple rule-based alerting.
-# 3. Z-score anomaly: Detects sudden spikes outside normal range.
-
 import asyncio
 import logging
 from dataclasses import dataclass, field
@@ -11,7 +7,6 @@ from datetime import datetime, timedelta, timezone
 from enum import Enum
 from typing import List, Optional, Dict, Any, Tuple
 from uuid import UUID
-
 import numpy as np
 from scipy import stats as scipy_stats
 from sqlalchemy.ext.asyncio import AsyncSession
