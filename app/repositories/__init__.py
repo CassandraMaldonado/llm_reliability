@@ -1,12 +1,10 @@
-# all domain repositories inheriting from BaseRepository, each adds domain query methods.
+# Repositories inheriting from BaseRepository, each adds domain query methods.
 
 import uuid
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
-
 from sqlalchemy import select, func, and_, desc, text
 from sqlalchemy.ext.asyncio import AsyncSession
-
 from app.repositories.base import BaseRepository
 from app.models import (
     Organization, User, ApiKey,
