@@ -10,8 +10,7 @@ UUIDStr = uuid.UUID
 
 T = TypeVar("T")
 
-# standard paginated list response, all list endpoints return this shape.
-    #Example response:
+# standard paginated list response.
         #"items": [...],
         #"total": 1523,
         #"page": 1,
