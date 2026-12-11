@@ -4,12 +4,10 @@ import logging
 import time
 import uuid
 from contextlib import asynccontextmanager
-
 import structlog
 from fastapi import FastAPI, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-
 from app.core.config import settings
 from app.core.database import engine, Base
 from app.api.v1.router import api_router
