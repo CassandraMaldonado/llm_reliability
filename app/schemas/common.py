@@ -1,10 +1,8 @@
-# Shared Pydantic primitives used across all schemas.
-# pagination strategy is cursor based.
+# Shared Pydantic primitives used across all schemas pagination strategy is cursor based.
 
 import uuid
 from datetime import datetime
 from typing import Generic, List, Optional, TypeVar, Annotated, Any, Dict
-
 from pydantic import BaseModel, ConfigDict, Field
 
 # type alias for UUID fields that serialize as strings in JSON.
