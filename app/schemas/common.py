@@ -31,7 +31,7 @@ class CursorPage(BaseModel):
     cursor: Optional[str] = None
     limit: int = Field(default=20, ge=1, le=100)
 
-# problem Details error format.
+# error format.
 class ErrorResponse(BaseModel):
     error: str                          
     message: str                        
