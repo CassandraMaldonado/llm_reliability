@@ -2,16 +2,13 @@
 # Alert evaluation: check all active alert rules against current metrics.
 # Notifications: webhook and email.
 
-
 import asyncio
 import logging
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Optional
 from uuid import UUID
-
 import httpx
 from celery import shared_task
-
 from app.core.database import get_db_context
 from app.models import MonitoringMetric, Alert
 
