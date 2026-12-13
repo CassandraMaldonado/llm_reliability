@@ -1,6 +1,5 @@
 # Metrics aggregation: roll up raw traces into MonitoringMetric records.
-# Alert evaluation: check all active alert rules against current metrics.
-# Notifications: webhook and email.
+# Alert evaluation: check all active alert rules against current metrics. webhook and email.
 
 import asyncio
 import logging
