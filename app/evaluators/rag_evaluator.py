@@ -11,9 +11,7 @@
 import asyncio
 import json
 from typing import Dict, List, Optional
-
 import openai
-
 from app.core.config import settings
 
 # evaluates a RAG pipeline output across 5 core metrics.
