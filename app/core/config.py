@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     DATABASE_POOL_SIZE: int = 10
     DATABASE_MAX_OVERFLOW: int = 20
     DATABASE_POOL_TIMEOUT: int = 30
-    DATABASE_ECHO: bool = False  # Set True in dev to log all SQL
+    DATABASE_ECHO: bool = False
 
     # redis.
     REDIS_URL: RedisDsn = "redis://localhost:6379/0" 
