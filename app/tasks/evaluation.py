@@ -111,7 +111,6 @@ async def _run_evaluation_async(
     evaluator_api_key: Optional[str],
     evaluator_model: str,
 ) -> dict:
-# async implementation of the evaluation pipeline.
     from app.core.database import get_db_context
     from app.models import ExperimentRun, DatasetRow, LLMTrace, EvaluationResult
     from app.evaluators.metrics import EvaluationRunner, MetricInput
