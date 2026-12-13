@@ -5,7 +5,6 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
-    # app.
     APP_NAME: str = "MANGOS LLM Reliability Platform"
     APP_VERSION: str = "0.1.0"
     ENVIRONMENT: str = "development"  # development, staging or production.
@@ -64,7 +63,7 @@ class Settings(BaseSettings):
 
     # rate limiting.
     RATE_LIMIT_DEFAULT_RPM: int = 100      
-    RATE_LIMIT_EVAL_RPM: int = 10          # eval jobs are expensive.
+    RATE_LIMIT_EVAL_RPM: int = 10       
 
     # storage.
     # Local disk in dev; swap for S3_BUCKET in prod via same interface
