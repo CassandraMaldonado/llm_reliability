@@ -3,9 +3,7 @@
 import uuid
 from datetime import datetime
 from typing import Any, Dict, List, Optional
-
 from pydantic import BaseModel, ConfigDict, Field
-
 
 class ExperimentCreate(BaseModel):
     name: str = Field(min_length=1, max_length=255)
@@ -96,7 +94,7 @@ class RunCompareRequest(BaseModel):
 class RunMetricComparison(BaseModel):
     metric: str
     values: Dict[str, Optional[float]]
-    winner_run_id: Optional[str]        # run with best value.
+    winner_run_id: Optional[str]        
     delta_pct: Optional[float]          # % improvement of best vs worst.
 
 
