@@ -12,10 +12,9 @@ from sqlalchemy.orm import DeclarativeBase
 from sqlalchemy.pool import NullPool
 from app.core.config import settings
 
-# SQLAlchemy declarative base.
+# SQLAlchemy.
 class Base(DeclarativeBase):
     pass
-
 
 # creates AsyncEngine.
 def create_engine(for_testing: bool = False) -> AsyncEngine:
