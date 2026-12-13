@@ -73,7 +73,6 @@ class DatabaseTask(Task):
 
 
 # evaluation task.
-
 @celery_app.task(
     bind=True,
     base=DatabaseTask,
@@ -92,7 +91,6 @@ def run_evaluation_task(
     evaluator_api_key: Optional[str] = None,
     evaluator_model: str = "gpt-4o-mini",
 ) -> dict:
-# main evaluation task.
 # returns summary statistics.
 
     return self.run_async(_run_evaluation_async(
