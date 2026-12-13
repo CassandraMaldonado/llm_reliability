@@ -7,11 +7,9 @@ import time
 from datetime import datetime, timezone
 from typing import List, Optional
 from uuid import UUID
-
 import numpy as np
 from celery import Celery, Task
 from celery.utils.log import get_task_logger
-
 from app.core.config import settings
 
 logger = get_task_logger(__name__)
