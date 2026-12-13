@@ -66,7 +66,7 @@ class ExperimentRunResponse(BaseModel):
     status: str  # pending, running, completed, failed
     system_prompt: Optional[str]
     hyperparameters: Dict[str, Any]
-    # Aggregated metrics (populated after run completes)
+    # metrics from run completes.
     avg_latency_ms: Optional[float]
     avg_cost_usd: Optional[float]
     total_cost_usd: Optional[float]
