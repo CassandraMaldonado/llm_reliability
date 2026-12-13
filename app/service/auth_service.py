@@ -168,6 +168,5 @@ class AuthService:
             return None
         if api_key.expires_at and api_key.expires_at < datetime.now(timezone.utc):
             return None
-        # update used.
         await self.api_keys.update_last_used(api_key)
         return await self.users.get_by_id_any_org(api_key.user_id)
