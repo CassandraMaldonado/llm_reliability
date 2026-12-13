@@ -20,7 +20,7 @@ class EvaluationResultResponse(BaseModel):
     latency_ms: Optional[float]
     created_at: datetime
 
-# aggregated evaluation metrics.
+# eval metrics.
 class EvaluationSummary(BaseModel):
     run_id: str
     total_evaluated: int
