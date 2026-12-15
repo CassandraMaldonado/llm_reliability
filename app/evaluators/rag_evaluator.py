@@ -1,6 +1,6 @@
 # Evaluating the quality of the pipeline.
 
-# The evaluator combines LLM scoring with semantic similarity checks to measure both retrieval quality and answer quality.
+# The evaluator combines scoring with semantic similarity checks to measure both retrieval quality and answer quality.
 
 # retrieval precision: how many of the retrieved chunks are actually relevant to the question.
 # retrieval recall: how much of the information needed for the answer was successfully retrieved.
@@ -14,7 +14,7 @@ from typing import Dict, List, Optional
 import openai
 from app.core.config import settings
 
-# evaluates a RAG pipeline output across 5 core metrics.
+# evaluates a RAG pipeline.
 class RAGEvaluator:
     def __init__(self):
         self.client = openai.AsyncOpenAI(api_key=settings.OPENAI_API_KEY)
