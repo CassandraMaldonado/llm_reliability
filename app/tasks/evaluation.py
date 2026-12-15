@@ -233,7 +233,7 @@ async def _run_evaluation_async(
                     failed += 1
                     continue
 
-            # computes aggregate stats.
+            # aggregate stats.
             run.completed_samples = completed
             run.failed_samples = failed
 
