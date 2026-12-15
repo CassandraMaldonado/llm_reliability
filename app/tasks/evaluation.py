@@ -116,7 +116,6 @@ async def _run_evaluation_async(
     logger.info(f"Starting evaluation for run {run_id}")
 
     async with get_db_context() as db:
-        # load run.
         result = await db.execute(select(ExperimentRun).where(ExperimentRun.id == run_id))
         run = result.scalar_one_or_none()
         if not run:
@@ -287,7 +286,6 @@ async def _run_evaluation_async(
             logger.error(f"Run {run_id} failed: {e}")
             raise
 
-# calls the LLM and returns a normalized response.
 async def _call_llm(run: "ExperimentRun", prompt: str) -> dict:
     import httpx
 
