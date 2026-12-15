@@ -89,7 +89,7 @@ class RAGEvaluator:
             scores.append(score)
         return round(sum(scores) / len(scores), 4) if scores else 0.0
 
-           """Overall relevance of the retrieved context set to the question."""
+# overall relevance of the retrieved context set to the question.
     async def _evaluate_context_relevance(
         self, question: str, contexts: List[str]
     ) -> float:
@@ -100,7 +100,7 @@ class RAGEvaluator:
             "Score 1.0=perfectly relevant, 0.0=completely irrelevant."
         )
 
-# is the answer grounded in the retrieved context?
+# is the answer grounded in the retrieved context.
     async def _evaluate_groundedness(self, answer: str, contexts: List[str]) -> float:
         context_str = "\n\n---\n\n".join(contexts[:3])
         return await self._judge(
