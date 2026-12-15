@@ -13,7 +13,6 @@ from app.core.config import settings
 
 logger = get_task_logger(__name__)
 
-# celery app.
 celery_app = Celery(
     "mangos",
     broker=settings.CELERY_BROKER_URL,
@@ -41,7 +40,7 @@ celery_app.conf.update(
     },
     task_default_queue="default",
 
-    # beats schedule for periodic tasks.
+    # for periodic tasks.
     beat_schedule={
         "drift-detection": {
             "task": "app.tasks.monitoring.run_drift_detection",
