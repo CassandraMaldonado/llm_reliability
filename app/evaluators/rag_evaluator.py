@@ -1,4 +1,4 @@
-# Tools for evaluating the quality of the RAG pipeline.
+# Evaluating the quality of the pipeline.
 
 # The evaluator combines LLM scoring with semantic similarity checks to measure both retrieval quality and answer quality.
 
