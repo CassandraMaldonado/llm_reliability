@@ -1,4 +1,4 @@
-# Evaluating the quality of the pipeline. scoring with semantic similarity checks to measure both retrieval quality and answer quality.
+# Evaluating the quality of the pipeline by scoring with semantic similarity checks to measure both retrieval quality and answer quality.
 
 # retrieval precision: how many of the retrieved chunks are actually relevant to the question.
 # retrieval recall: how much of the information needed for the answer was successfully retrieved.
