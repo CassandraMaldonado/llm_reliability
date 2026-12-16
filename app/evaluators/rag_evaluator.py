@@ -73,10 +73,10 @@ class RAGEvaluator:
         except Exception:
             return 0.0
 
+        """What fraction of retrieved chunks are relevant to the question?"""
     async def _evaluate_retrieval_precision(
         self, question: str, contexts: List[str]
     ) -> float:
-        """What fraction of retrieved chunks are relevant to the question?"""
         scores = []
         for ctx in contexts[:5]:  # cap at 5 to control cost
             score = await self._judge(
