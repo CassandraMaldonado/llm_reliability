@@ -12,7 +12,6 @@ from typing import Dict, List, Optional
 import openai
 from app.core.config import settings
 
-# evaluates a RAG pipeline.
 class RAGEvaluator:
     def __init__(self):
         self.client = openai.AsyncOpenAI(api_key=settings.OPENAI_API_KEY)
@@ -50,7 +49,7 @@ class RAGEvaluator:
 
         return results
 
-# calls the LLM judge and parses it from 0-1 score.
+# the LLM judge parses it from 0-1 score.
     async def _judge(self, prompt: str) -> float:
         try:
             response = await self.client.chat.completions.create(
