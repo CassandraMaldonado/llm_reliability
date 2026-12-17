@@ -1,7 +1,6 @@
 from typing import Optional
 from fastapi import APIRouter, Depends, HTTPException, Query, BackgroundTasks
 from sqlalchemy.ext.asyncio import AsyncSession
-
 from app.api.deps import get_current_user, get_db
 from app.models import User
 from app.repositories import DriftRepository, TraceRepository
