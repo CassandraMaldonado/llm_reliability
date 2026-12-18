@@ -208,7 +208,7 @@ async def _evaluate_alerts_async():
 
         await session.commit()
 
-# dispatch alert notification, it supports webhook and email.
+# alert notification.
 async def _fire_notification(channel: str, config: Dict, alert: Alert):
     if channel == "webhook":
         url = config.get("url")
