@@ -4,14 +4,12 @@
 import uuid
 from datetime import datetime
 from typing import Optional, List, Any, Dict
-
 from sqlalchemy import (
     String, Text, Boolean, Float, Integer, DateTime,
     ForeignKey, func, Index
 )
 from sqlalchemy.dialects.postgresql import UUID, JSONB, ARRAY
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-
 from app.core.database import Base
 
 # mixing that adds created_at and updated_at.
