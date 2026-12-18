@@ -1,5 +1,4 @@
-# They define the database tables in Python.
-
+# Database tables in Python.
 # All UUIDs as primary keys, organization_id on every model.
 
 import uuid
