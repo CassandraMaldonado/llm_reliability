@@ -1,5 +1,3 @@
-# Shared Pydantic primitives used across all schemas pagination strategy is cursor based.
-
 import uuid
 from datetime import datetime
 from typing import Generic, List, Optional, TypeVar, Annotated, Any, Dict
