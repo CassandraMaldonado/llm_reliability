@@ -71,8 +71,8 @@ class DriftDetector:
     METRIC_CONFIG: Dict[str, Dict[str, Any]] = {
         "latency_ms": {
             "higher_is_worse": True,
-            "threshold_critical": 10000,   # 10s is critical
-            "threshold_warning": 5000,     # 5s is warning
+            "threshold_critical": 10000,
+            "threshold_warning": 5000,     
             "description": "Response latency",
             "unit": "ms",
         },
