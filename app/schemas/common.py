@@ -8,7 +8,7 @@ UUIDStr = uuid.UUID
 
 T = TypeVar("T")
 
-# standard paginated list response.
+# list response.
         #"items": [...],
         #"total": 1523,
         #"page": 1,
@@ -45,4 +45,4 @@ class SuccessResponse(BaseModel):
 class TimeRangeFilter(BaseModel):
     start_time: Optional[datetime] = None
     end_time: Optional[datetime] = None
-    window_hours: Optional[int] = Field(default=24, ge=1, le=720)  # max 30 days
+    window_hours: Optional[int] = Field(default=24, ge=1, le=720)
